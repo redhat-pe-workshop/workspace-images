@@ -4,7 +4,10 @@ version: latest
 description: "Installs OpenCode"
 args:
 - name: OPENCODE_VERSION
-  value: v1.17.11
+  value: v1.19.6
+packages:
+  install:
+  - ripgrep
 execute:
 - script: install.sh
 
